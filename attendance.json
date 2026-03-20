@@ -1,0 +1,102 @@
+[
+  {
+    "user_id": "U001",
+    "date": { "$date": "2020-10-15T00:00:00Z" },
+    "status": "present"
+  },
+  {
+    "user_id": "U002",
+    "date": { "$date": "2020-10-15T00:00:00Z" },
+    "status": "absent"
+  },
+  {
+    "user_id": "U003",
+    "date": { "$date": "2020-10-16T00:00:00Z" },
+    "status": "present"
+  },
+  {
+    "user_id": "U004",
+    "date": { "$date": "2020-10-16T00:00:00Z" },
+    "status": "absent"
+  },
+  {
+    "user_id": "U005",
+    "date": { "$date": "2020-10-17T00:00:00Z" },
+    "status": "present"
+  },
+  {
+    "user_id": "U006",
+    "date": { "$date": "2020-10-17T00:00:00Z" },
+    "status": "absent"
+  },
+  {
+    "user_id": "U007",
+    "date": { "$date": "2020-10-18T00:00:00Z" },
+    "status": "present"
+  },
+  {
+    "user_id": "U008",
+    "date": { "$date": "2020-10-18T00:00:00Z" },
+    "status": "absent"
+  },
+  {
+    "user_id": "U009",
+    "date": { "$date": "2020-10-19T00:00:00Z" },
+    "status": "present"
+  },
+  {
+    "user_id": "U010",
+    "date": { "$date": "2020-10-19T00:00:00Z" },
+    "status": "absent"
+  },
+  {
+    "user_id": "U011",
+    "date": { "$date": "2020-10-20T00:00:00Z" },
+    "status": "present"
+  },
+  {
+    "user_id": "U012",
+    "date": { "$date": "2020-10-20T00:00:00Z" },
+    "status": "absent"
+  },
+  {
+    "user_id": "U013",
+    "date": { "$date": "2020-10-21T00:00:00Z" },
+    "status": "present"
+  },
+  {
+    "user_id": "U014",
+    "date": { "$date": "2020-10-21T00:00:00Z" },
+    "status": "absent"
+  },
+  {
+    "user_id": "U015",
+    "date": { "$date": "2020-10-22T00:00:00Z" },
+    "status": "present"
+  },
+  {
+    "user_id": "U016",
+    "date": { "$date": "2020-10-22T00:00:00Z" },
+    "status": "absent"
+  },
+  {
+    "user_id": "U017",
+    "date": { "$date": "2020-10-23T00:00:00Z" },
+    "status": "present"
+  },
+  {
+    "user_id": "U018",
+    "date": { "$date": "2020-10-23T00:00:00Z" },
+    "status": "absent"
+  },
+  {
+    "user_id": "U019",
+    "date": { "$date": "2020-10-24T00:00:00Z" },
+    "status": "present"
+  },
+  {
+    "user_id": "U020",
+    "date": { "$date": "2020-10-24T00:00:00Z" },
+    "status": "absent"
+  }
+]

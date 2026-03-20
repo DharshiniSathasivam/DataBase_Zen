@@ -1,0 +1,122 @@
+[
+  {
+    "user_id": "U001",
+    "problems_solved": 120,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-20T00:00:00Z" }
+  },
+  {
+    "user_id": "U002",
+    "problems_solved": 85,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-22T00:00:00Z" }
+  },
+  {
+    "user_id": "U003",
+    "problems_solved": 150,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-18T00:00:00Z" }
+  },
+  {
+    "user_id": "U004",
+    "problems_solved": 60,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-19T00:00:00Z" }
+  },
+  {
+    "user_id": "U005",
+    "problems_solved": 175,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-21T00:00:00Z" }
+  },
+  {
+    "user_id": "U006",
+    "problems_solved": 90,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-23T00:00:00Z" }
+  },
+  {
+    "user_id": "U007",
+    "problems_solved": 200,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-24T00:00:00Z" }
+  },
+  {
+    "user_id": "U008",
+    "problems_solved": 45,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-25T00:00:00Z" }
+  },
+  {
+    "user_id": "U009",
+    "problems_solved": 130,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-26T00:00:00Z" }
+  },
+  {
+    "user_id": "U010",
+    "problems_solved": 110,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-27T00:00:00Z" }
+  },
+  {
+    "user_id": "U011",
+    "problems_solved": 95,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-28T00:00:00Z" }
+  },
+  {
+    "user_id": "U012",
+    "problems_solved": 160,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-29T00:00:00Z" }
+  },
+  {
+    "user_id": "U013",
+    "problems_solved": 75,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-30T00:00:00Z" }
+  },
+  {
+    "user_id": "U014",
+    "problems_solved": 140,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-15T00:00:00Z" }
+  },
+  {
+    "user_id": "U015",
+    "problems_solved": 55,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-16T00:00:00Z" }
+  },
+  {
+    "user_id": "U016",
+    "problems_solved": 180,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-17T00:00:00Z" }
+  },
+  {
+    "user_id": "U017",
+    "problems_solved": 100,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-18T00:00:00Z" }
+  },
+  {
+    "user_id": "U018",
+    "problems_solved": 70,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-19T00:00:00Z" }
+  },
+  {
+    "user_id": "U019",
+    "problems_solved": 190,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-20T00:00:00Z" }
+  },
+  {
+    "user_id": "U020",
+    "problems_solved": 115,
+    "total_problems": 200,
+    "last_updated": { "$date": "2020-10-21T00:00:00Z" }
+  }
+]

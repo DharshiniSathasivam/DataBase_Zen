@@ -1,0 +1,107 @@
+[
+  {
+    "task_id": "TK001",
+    "task_name": "Build a webpage",
+    "due_date": { "$date": "2020-10-05T00:00:00Z" },
+    "submitted_by": ["U001", "U003", "U005"],
+    "topic_id": "T001"
+  },
+  {
+    "task_id": "TK002",
+    "task_name": "Flexbox Layout",
+    "due_date": { "$date": "2020-10-07T00:00:00Z" },
+    "submitted_by": ["U002", "U004"],
+    "topic_id": "T002"
+  },
+  {
+    "task_id": "TK003",
+    "task_name": "JS Functions",
+    "due_date": { "$date": "2020-10-10T00:00:00Z" },
+    "submitted_by": ["U001", "U006", "U007"],
+    "topic_id": "T003"
+  },
+  {
+    "task_id": "TK004",
+    "task_name": "ES6 Arrow Functions",
+    "due_date": { "$date": "2020-10-12T00:00:00Z" },
+    "submitted_by": ["U008", "U009"],
+    "topic_id": "T004"
+  },
+  {
+    "task_id": "TK005",
+    "task_name": "DOM Events",
+    "due_date": { "$date": "2020-10-14T00:00:00Z" },
+    "submitted_by": ["U010", "U011", "U012"],
+    "topic_id": "T005"
+  },
+  {
+    "task_id": "TK006",
+    "task_name": "React Components",
+    "due_date": { "$date": "2020-10-16T00:00:00Z" },
+    "submitted_by": ["U013", "U014"],
+    "topic_id": "T006"
+  },
+  {
+    "task_id": "TK007",
+    "task_name": "Node Server Setup",
+    "due_date": { "$date": "2020-10-18T00:00:00Z" },
+    "submitted_by": ["U015", "U016", "U017"],
+    "topic_id": "T007"
+  },
+  {
+    "task_id": "TK008",
+    "task_name": "Express Routes",
+    "due_date": { "$date": "2020-10-20T00:00:00Z" },
+    "submitted_by": ["U018"],
+    "topic_id": "T008"
+  },
+  {
+    "task_id": "TK009",
+    "task_name": "MongoDB CRUD",
+    "due_date": { "$date": "2020-10-22T00:00:00Z" },
+    "submitted_by": ["U019", "U020"],
+    "topic_id": "T009"
+  },
+  {
+    "task_id": "TK010",
+    "task_name": "Build REST API",
+    "due_date": { "$date": "2020-10-24T00:00:00Z" },
+    "submitted_by": ["U001", "U002", "U003"],
+    "topic_id": "T010"
+  },
+  {
+    "task_id": "TK011",
+    "task_name": "Git Branching",
+    "due_date": { "$date": "2020-10-26T00:00:00Z" },
+    "submitted_by": ["U004", "U005"],
+    "topic_id": "T011"
+  },
+  {
+    "task_id": "TK012",
+    "task_name": "React Hooks Practice",
+    "due_date": { "$date": "2020-10-28T00:00:00Z" },
+    "submitted_by": ["U006", "U007", "U008"],
+    "topic_id": "T012"
+  },
+  {
+    "task_id": "TK013",
+    "task_name": "Redux Store",
+    "due_date": { "$date": "2020-10-29T00:00:00Z" },
+    "submitted_by": ["U009", "U010"],
+    "topic_id": "T013"
+  },
+  {
+    "task_id": "TK014",
+    "task_name": "JWT Login System",
+    "due_date": { "$date": "2020-10-30T00:00:00Z" },
+    "submitted_by": ["U011", "U012", "U013"],
+    "topic_id": "T014"
+  },
+  {
+    "task_id": "TK015",
+    "task_name": "Deploy to Netlify",
+    "due_date": { "$date": "2020-10-31T00:00:00Z" },
+    "submitted_by": ["U014", "U015"],
+    "topic_id": "T015"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "company_name": "Google",
+    "drive_date": { "$date": "2020-10-15T00:00:00Z" },
+    "appeared_students": ["U001", "U002", "U003"],
+    "selected_students": ["U001"]
+  },
+  {
+    "company_name": "Amazon",
+    "drive_date": { "$date": "2020-10-18T00:00:00Z" },
+    "appeared_students": ["U004", "U005", "U006"],
+    "selected_students": ["U005"]
+  },
+  {
+    "company_name": "Zoho",
+    "drive_date": { "$date": "2020-10-20T00:00:00Z" },
+    "appeared_students": ["U007", "U008"],
+    "selected_students": []
+  },
+  {
+    "company_name": "Microsoft",
+    "drive_date": { "$date": "2020-10-22T00:00:00Z" },
+    "appeared_students": ["U009", "U010", "U011"],
+    "selected_students": ["U009", "U010"]
+  },
+  {
+    "company_name": "Infosys",
+    "drive_date": { "$date": "2020-10-24T00:00:00Z" },
+    "appeared_students": ["U012", "U013"],
+    "selected_students": ["U013"]
+  },
+  {
+    "company_name": "TCS",
+    "drive_date": { "$date": "2020-10-25T00:00:00Z" },
+    "appeared_students": ["U014", "U015", "U016"],
+    "selected_students": ["U014"]
+  },
+  {
+    "company_name": "Wipro",
+    "drive_date": { "$date": "2020-10-27T00:00:00Z" },
+    "appeared_students": ["U017", "U018"],
+    "selected_students": []
+  },
+  {
+    "company_name": "Cognizant",
+    "drive_date": { "$date": "2020-10-28T00:00:00Z" },
+    "appeared_students": ["U019", "U020", "U001"],
+    "selected_students": ["U019"]
+  },
+  {
+    "company_name": "HCL",
+    "drive_date": { "$date": "2020-10-29T00:00:00Z" },
+    "appeared_students": ["U002", "U003", "U004"],
+    "selected_students": ["U002"]
+  },
+  {
+    "company_name": "Accenture",
+    "drive_date": { "$date": "2020-10-30T00:00:00Z" },
+    "appeared_students": ["U005", "U006", "U007"],
+    "selected_students": ["U006"]
+  }
+]

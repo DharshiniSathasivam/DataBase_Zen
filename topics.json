@@ -1,0 +1,92 @@
+[
+  {
+    "topic_id": "T001",
+    "topic_name": "HTML Basics",
+    "taught_date": { "$date": "2020-10-01T00:00:00Z" },
+    "batch": "B1"
+  },
+  {
+    "topic_id": "T002",
+    "topic_name": "CSS Flexbox",
+    "taught_date": { "$date": "2020-10-03T00:00:00Z" },
+    "batch": "B1"
+  },
+  {
+    "topic_id": "T003",
+    "topic_name": "JavaScript Basics",
+    "taught_date": { "$date": "2020-10-05T00:00:00Z" },
+    "batch": "B2"
+  },
+  {
+    "topic_id": "T004",
+    "topic_name": "ES6 Features",
+    "taught_date": { "$date": "2020-10-07T00:00:00Z" },
+    "batch": "B2"
+  },
+  {
+    "topic_id": "T005",
+    "topic_name": "DOM Manipulation",
+    "taught_date": { "$date": "2020-10-10T00:00:00Z" },
+    "batch": "B3"
+  },
+  {
+    "topic_id": "T006",
+    "topic_name": "React Basics",
+    "taught_date": { "$date": "2020-10-12T00:00:00Z" },
+    "batch": "B3"
+  },
+  {
+    "topic_id": "T007",
+    "topic_name": "Node.js Intro",
+    "taught_date": { "$date": "2020-10-14T00:00:00Z" },
+    "batch": "B4"
+  },
+  {
+    "topic_id": "T008",
+    "topic_name": "Express.js",
+    "taught_date": { "$date": "2020-10-16T00:00:00Z" },
+    "batch": "B4"
+  },
+  {
+    "topic_id": "T009",
+    "topic_name": "MongoDB Basics",
+    "taught_date": { "$date": "2020-10-19T00:00:00Z" },
+    "batch": "B5"
+  },
+  {
+    "topic_id": "T010",
+    "topic_name": "REST API",
+    "taught_date": { "$date": "2020-10-21T00:00:00Z" },
+    "batch": "B5"
+  },
+  {
+    "topic_id": "T011",
+    "topic_name": "Git & GitHub",
+    "taught_date": { "$date": "2020-10-23T00:00:00Z" },
+    "batch": "B1"
+  },
+  {
+    "topic_id": "T012",
+    "topic_name": "React Hooks",
+    "taught_date": { "$date": "2020-10-25T00:00:00Z" },
+    "batch": "B2"
+  },
+  {
+    "topic_id": "T013",
+    "topic_name": "Redux",
+    "taught_date": { "$date": "2020-10-27T00:00:00Z" },
+    "batch": "B3"
+  },
+  {
+    "topic_id": "T014",
+    "topic_name": "JWT Auth",
+    "taught_date": { "$date": "2020-10-29T00:00:00Z" },
+    "batch": "B4"
+  },
+  {
+    "topic_id": "T015",
+    "topic_name": "Deployment",
+    "taught_date": { "$date": "2020-10-31T00:00:00Z" },
+    "batch": "B5"
+  }
+]

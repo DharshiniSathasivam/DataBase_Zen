@@ -1,0 +1,182 @@
+[
+  {
+    "user_id": "U001",
+    "name": "John Doe",
+    "email": "john@gmail.com",
+    "phone": "9876543210",
+    "mentor_id": "M001",
+    "batch": "B1",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U002",
+    "name": "Jane Smith",
+    "email": "jane@gmail.com",
+    "phone": "9876543211",
+    "mentor_id": "M001",
+    "batch": "B1",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U003",
+    "name": "Peter Parker",
+    "email": "peter@gmail.com",
+    "phone": "9876543212",
+    "mentor_id": "M001",
+    "batch": "B1",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U004",
+    "name": "Bruce Wayne",
+    "email": "bruce@gmail.com",
+    "phone": "9876543213",
+    "mentor_id": "M002",
+    "batch": "B2",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U005",
+    "name": "Clark Kent",
+    "email": "clark@gmail.com",
+    "phone": "9876543214",
+    "mentor_id": "M002",
+    "batch": "B2",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U006",
+    "name": "Diana Prince",
+    "email": "diana@gmail.com",
+    "phone": "9876543215",
+    "mentor_id": "M002",
+    "batch": "B2",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U007",
+    "name": "Tony Stark",
+    "email": "tony@gmail.com",
+    "phone": "9876543216",
+    "mentor_id": "M003",
+    "batch": "B3",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U008",
+    "name": "Steve Rogers",
+    "email": "steve@gmail.com",
+    "phone": "9876543217",
+    "mentor_id": "M003",
+    "batch": "B3",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U009",
+    "name": "Natasha Romanoff",
+    "email": "natasha@gmail.com",
+    "phone": "9876543218",
+    "mentor_id": "M003",
+    "batch": "B3",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U010",
+    "name": "Wanda Maximoff",
+    "email": "wanda@gmail.com",
+    "phone": "9876543219",
+    "mentor_id": "M004",
+    "batch": "B4",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U011",
+    "name": "Vision",
+    "email": "vision@gmail.com",
+    "phone": "9876543220",
+    "mentor_id": "M004",
+    "batch": "B4",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U012",
+    "name": "Scott Lang",
+    "email": "scott@gmail.com",
+    "phone": "9876543221",
+    "mentor_id": "M004",
+    "batch": "B4",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U013",
+    "name": "Hope Van Dyne",
+    "email": "hope@gmail.com",
+    "phone": "9876543222",
+    "mentor_id": "M005",
+    "batch": "B5",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U014",
+    "name": "Sam Wilson",
+    "email": "sam@gmail.com",
+    "phone": "9876543223",
+    "mentor_id": "M005",
+    "batch": "B5",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U015",
+    "name": "Bucky Barnes",
+    "email": "bucky@gmail.com",
+    "phone": "9876543224",
+    "mentor_id": "M005",
+    "batch": "B5",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U016",
+    "name": "Thor Odinson",
+    "email": "thor@gmail.com",
+    "phone": "9876543225",
+    "mentor_id": "M001",
+    "batch": "B1",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U017",
+    "name": "Loki Laufeyson",
+    "email": "loki@gmail.com",
+    "phone": "9876543226",
+    "mentor_id": "M002",
+    "batch": "B2",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U018",
+    "name": "Nick Fury",
+    "email": "nick@gmail.com",
+    "phone": "9876543227",
+    "mentor_id": "M003",
+    "batch": "B3",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U019",
+    "name": "Carol Danvers",
+    "email": "carol@gmail.com",
+    "phone": "9876543228",
+    "mentor_id": "M004",
+    "batch": "B4",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  },
+  {
+    "user_id": "U020",
+    "name": "Clint Barton",
+    "email": "clint@gmail.com",
+    "phone": "9876543229",
+    "mentor_id": "M005",
+    "batch": "B5",
+    "joined_date": { "$date": "2020-09-01T00:00:00Z" }
+  }
+]
